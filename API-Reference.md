@@ -63,4 +63,4 @@ That's hierarcical list of properties, which you can get from vMix state.
 You can get element index from [http://localhost:8088/API?](http://localhost:8088/API?) link.
 
 ## Where it can be useful
-That's useful for making data-based scripts, for example you need set values for one title is some property equal one and for another title if it's equal zero. And so on, that's very powerful feature which can help automate your work.
+That's useful for making data-based scripts, for example you need set values for one title when some property equal **one** and for another title if it's equal **zero**. And so on. That's very powerful feature which can help automate your work.
