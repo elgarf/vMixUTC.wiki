@@ -59,6 +59,7 @@ That's hierarcical list of properties, which you can get from vMix state.
 
 2. Getting some data from XAML title
 > _('Inputs[78520042-b6df-4aac-8c17-d3d7f056c24b].Elements[0].Text')
+
 You can get element index from [http://localhost:8088/API?](http://localhost:8088/API?) link.
 
 ## Where it can be useful
