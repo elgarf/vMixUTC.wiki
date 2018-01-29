@@ -33,4 +33,4 @@ So, if condition is true commands 2-5 executed, and 7-8 skipped; if condition is
 ### UpdateInternalButtonState
 **UpdateInternalButtonState** command updates state, which used only into state dependent buttons.
 ## vMix API commands
-All other commands are from vMix API, you can add them manually to __Functions.xml__ file, or use existing ones.
+All other commands are from vMix API, you can add them manually to _Functions.xml_ file, or use existing ones.
