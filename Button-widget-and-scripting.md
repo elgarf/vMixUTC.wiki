@@ -1,0 +1,3 @@
+Button widget is most complex widget in UTC. Using it you can just execute some API functions or completely automate your work. With ExecLink capabilities it also can interact with another widgets.
+## Execution flow
+By default commands in script executed sequentially, but with **Condition** and **GoTo** commands you can make branches and loops. Just don't forget to add **Timer** delay because script don't wait command execution.
