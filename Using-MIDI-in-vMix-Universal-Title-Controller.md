@@ -6,7 +6,7 @@ The **MIDI Device widget** in vMix UTC allows binding physical MIDI controls to 
 ## 🛠 Step-by-Step Setup
 
 ### 1. Adding MIDI Device
-1. Open UTC → Widgets tab  
+1. Open UTC → Right click on main field
 2. Click *Add Widget* → *MIDI Device*  
 3. Select your controller from dropdown
 
